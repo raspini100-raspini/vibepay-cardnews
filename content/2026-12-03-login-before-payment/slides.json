@@ -1,0 +1,96 @@
+{
+  "title": "로그인 붙이기 → 결제 붙이기, 순서가 중요한 이유",
+  "theme": "dark",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "바이브코딩 실전 · 붙이는 순서",
+      "title": "결제부터 붙였더니\n*누가* 샀는지 몰라요",
+      "sub": "로그인 먼저, 결제는 그다음\n개인도 온라인 결제 받기, 심사는 D+1"
+    },
+    {
+      "type": "content",
+      "title": "결제는 *두 가지*를\n해야 끝나요",
+      "body": "돈이 들어오는 것, 그리고\n누구에게 무엇을 열어줄지.\n그 '누구'가 로그인한 회원이에요."
+    },
+    {
+      "type": "content",
+      "num": 1,
+      "title": "왜 *로그인*이\n먼저일까요?",
+      "body": "주문에 회원 ID가 있으면\n결제한 그 사람에게 이용권을 열어주기 쉬워요.\n문의가 와도 누구 주문인지 찾기 편해요."
+    },
+    {
+      "type": "content",
+      "num": 2,
+      "title": "연결 고리는\n*회원 ID*로",
+      "body": "결제 요청에 내 회원 ID를 함께 담아두면\n완료 후 그 회원을 쉽게 찾을 수 있어요.\n이메일만으로 맞추면 어긋날 수 있어요."
+    },
+    {
+      "type": "content",
+      "num": 3,
+      "title": "비회원 결제는\n*안 되나요*?",
+      "body": "가능해요. 다만 결제 후 계정 연결과\n이메일 확인 설계가 따로 필요해요.\n구독·이용권형은 로그인 먼저가 가장 단순해요."
+    },
+    {
+      "type": "list",
+      "title": "저장해두는\n*붙이는 순서 5단계*",
+      "items": [
+        "로그인한 회원 확인",
+        "주문 생성 + 회원 ID 저장",
+        "결제 요청",
+        "서버에서 결제 재확인",
+        "그 회원에게 이용권 부여"
+      ]
+    },
+    {
+      "type": "point",
+      "kicker": "로그인·주문 연결은 내 서비스 몫",
+      "title": "결제 받기는\n*바이브페이*로 준비",
+      "stats": [
+        {
+          "big": "*D+1* 빠른 심사",
+          "label": "접수 후 D+1일 심사 (영업일 기준)\n보완 시 연장될 수 있어요"
+        },
+        {
+          "big": "*개인*도 온라인 결제 받기",
+          "label": "비사업자·개인도 PG 연동\n(심사·계약 후 이용)"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "순서는 *저장*,\n결제 신청은 프로필에서",
+      "body": "AI에게 이렇게 덧붙여요.\n'주문에 회원 ID 저장, 결제 완료 시\n그 회원에게만 이용권 부여'\n신청은 프로필 링크(vibe-pay.co.kr)",
+      "handle": "@vibepay2026"
+    }
+  ],
+  "caption": "결제 버튼부터 붙였는데, 누가 샀는지 연결이 안 되나요? 로그인 먼저, 결제는 그다음이에요.\n개인·비사업자도 PG 연동으로 고객에게 온라인 결제를 받을 수 있어요(심사·계약 후 이용). 바이브페이는 접수 후 D+1일(영업일 기준) 심사해요.\n아래 5단계는 저장해두고 개발 전에 다시 보세요.\n\n[저장용] 로그인 → 결제, 붙이는 순서 5단계\n1. 로그인한 회원을 확인해요.\n2. 서버가 주문을 만들고 회원 ID를 함께 저장해요.\n3. 결제를 요청해요. 결제 요청에 내 회원 ID를 함께 담아두면 연결이 쉬워요.\n4. 결제 완료 후 서버에서 결제를 다시 조회해 저장한 주문과 맞는지 확인해요.\n5. 그 회원에게 이용권·구독을 열어줘요.\n+ 중복 결제 방지 키는 클릭마다가 아니라 주문 단위로 한 번 만들어 재사용해요.\n+ 비회원 결제도 가능하지만, 결제 후 계정 연결과 이메일 확인 설계가 따로 필요해요.\n\nAI에게 이렇게 덧붙여 보세요: \"주문에 로그인한 회원 ID를 저장하고, 결제 완료 시 그 회원에게만 이용권을 부여해줘. 실제 연동 전에 테스트할 항목도 알려줘.\"\n\n※ 로그인·주문 연결·이용권 부여·환불 처리는 내 서비스가 구현할 부분이에요. 세부 방식은 이용하는 PG 연동 문서에서 확인해주세요.\n※ 회원 정보를 주문에 저장하면 개인정보 처리가 생겨요. 관련 의무는 별도로 확인해주세요.\n\n바이브페이는 접수 후 D+1일(영업일 기준) 심사해요. 보완이 필요하면 연장될 수 있어요.\n사업자등록이 없는 개인·비사업자도 PG 연동으로 고객에게 온라인 결제를 받을 수 있어요(심사·계약 후 이용). 판매 상품·운영 방식·업종에 따라 이용이 어려울 수 있어요.\n사업자등록·신고 의무는 판매 상황에 따라 별도로 확인해주세요.\n\n처음이라도 괜찮아요. 순서대로 준비하세요.\n순서는 저장해두고, 결제는 프로필 링크(vibe-pay.co.kr)에서 신청하세요.",
+  "hashtags": [
+    "#사이드프로젝트",
+    "#1인개발",
+    "#노코드",
+    "#바이브코딩",
+    "#결제연동",
+    "#온라인결제",
+    "#구독서비스",
+    "#로그인구현",
+    "#비사업자",
+    "#개인결제",
+    "#PG연동",
+    "#결제순서",
+    "#바이브페이"
+  ],
+  "sources": [
+    "https://vibepay-makers.copperlime.chatgpt.site/ (brand/vibepay.md, 2026-11-08 확인: 핵심 강점 2가지 / 접수 후 D+1일(영업일 기준)·보완 시 연장 / 개인 유형 신청, 심사·계약 후 이용, 자동 승인 아님 / 핵심 카피 '처음이라도 괜찮습니다. 순서대로 준비하세요.' / 로그인·주문 매핑·이용권 부여는 brand 기능 아님 → '내 서비스 몫'으로 표기)",
+    "https://www.tosspayments.com/blog/articles/54515 (결제 전 주문 ID·금액 서버 저장 후 대조, 스니펫 기준 → 5단계 ②④)",
+    "https://www.tosspayments.com/blog/articles/54253 (요청·인증·승인 흐름, 스니펫 기준)",
+    "https://developers.portone.io/docs/en/auth/guide/5 (결제 완료 후 서버 결제 조회로 재확인, 스니펫 기준 → 5단계 ④)",
+    "https://docs.stripe.com/checkout/fulfillment (결제 완료 후 이행 처리, 스니펫 기준 → 5단계 ⑤)",
+    "https://dev.to/stripe/enable-your-saas-users-to-access-paid-features-with-webhooks-4n8f (결제에 내 사용자 ID를 함께 넣어 사용자 연결, 2차 → 4장)",
+    "https://forum.bubble.io/t/saving-stripe-data-to-a-user-from-different-weebhook-event/372079 (커뮤니티: 사용자 ID 참조 권장, 이메일 매칭 비권장 → '어긋날 수 있어요'로 완화)",
+    "https://developer.squareup.com/forums/t/idempotency-issue-causing-duplicate-payment-attempts-through-the-square-payments-api-integration/27006 (중복 방지 키는 주문과 함께 저장·재사용 → 캡션 한 줄)",
+    "https://primer.io/docs/checkout/primer-checkout/guides-and-recipes/use-idempotency-keys (클릭마다 새 키 생성 시 보호 약화 → 캡션 한 줄)",
+    "https://www.bigcommerce.com/glossary/customer-accounts-vs-guest-checkout-how-use-each/ (게스트 결제 후 계정 연결 → 5장)",
+    "https://mojoauth.com/blog/guest-checkout-vs-account-login-passwordless-patterns.md (게스트 결제 이메일 확인 → 5장)"
+  ]
+}
