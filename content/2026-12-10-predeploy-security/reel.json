@@ -1,0 +1,98 @@
+{
+  "title": "바이브코딩으로 만든 서비스, 배포 전 보안 체크 5가지",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "배포 버튼 누르기 전",
+      "title": "로그아웃했는데\n*내 데이터*가\n보여요?",
+      "sub": "키 말고 자주 빠지는 보안 5가지",
+      "dur": 3
+    },
+    {
+      "type": "point",
+      "num": "1",
+      "title": "DB 행 권한\n*켜고* 확인하기",
+      "body": "공개 키로 DB를 직접 부른다면\n테이블마다 켜고 로그아웃해서 확인",
+      "dur": 4
+    },
+    {
+      "type": "point",
+      "num": "2",
+      "title": "관리자 페이지\n*서버*에서 막기",
+      "body": "버튼만 숨기면\n주소로 열릴 수 있어요\n서버에서 로그인·권한 확인",
+      "dur": 4
+    },
+    {
+      "type": "point",
+      "num": "3",
+      "title": "받는 값은\n*서버*에서 검증",
+      "body": "브라우저 검증은 우회될 수 있어요\n저장할 항목만 골라서 받아요",
+      "dur": 4
+    },
+    {
+      "type": "list",
+      "title": "4·5 배포 직전\n*노출·관리* 점검",
+      "items": [
+        "디버그·에러 노출 끄기",
+        "취약 패키지 알림 켜기",
+        "백업은 내 플랜에서 확인"
+      ],
+      "dur": 6
+    },
+    {
+      "type": "stat",
+      "kicker": "점검 끝, 다음은 결제",
+      "title": "점검 마쳤다면\n*결제* 연동 차례",
+      "stats": [
+        {
+          "big": "D+1 빠른 심사",
+          "label": "접수 후 D+1일 (영업일 기준)\n보완 시 연장될 수 있어요"
+        },
+        {
+          "big": "개인도\n온라인 결제 받기",
+          "label": "비사업자·개인도 PG 연동\n(심사·계약 후 이용)"
+        }
+      ],
+      "dur": 5
+    },
+    {
+      "type": "cta",
+      "title": "*저장*해두고\n배포 전 하나씩",
+      "body": "개인도 결제 받기\n프로필 링크(vibe-pay.co.kr)에서 신청",
+      "handle": "@vibepay2026",
+      "dur": 4
+    }
+  ],
+  "cover_scene": 0,
+  "caption": "개인·비사업자도 PG 연동으로 고객에게 온라인 결제를 받을 수 있어요(심사·계약 후 이용). 심사는 접수 후 D+1일(영업일 기준)로 빠르게 진행돼요.\n그 전에, AI로 만든 서비스를 배포하기 전 한 번 점검해볼 5가지를 정리했어요.\n\n[저장용] 배포 전 보안 체크 5가지\n□ 1. DB 행 권한: 공개 키로 브라우저에서 DB를 직접 부르는 구조라면, 테이블마다 행 권한(줄마다 누가 읽고 쓸지 정하는 규칙)을 켜고 규칙을 써요. 로그아웃 상태나 다른 계정으로 내 데이터가 읽히는지 직접 확인해요. 새 테이블을 만들 때마다 다시 확인해요.\n□ 2. 관리자 페이지·API: 버튼만 숨기면 주소를 직접 입력해 열릴 수 있어요. 서버에서 로그인과 권한을 확인해요. (결제 금액 서버 확인은 12/03편 참고)\n□ 3. 받는 값 검증: 브라우저 검증은 우회될 수 있어요. 서버에서 다시 검증하고, 저장할 항목만 골라서 받아요(권한·가격 같은 항목이 함께 바뀌지 않게).\n□ 4. 노출 점검: 운영에서는 디버그 모드를 끄고, 사용자에게는 짧은 에러 메시지만 보여줘요. 상세 내용은 서버 로그에 남겨요. 저장소가 공개인지, 커밋에 내부 문서·고객 데이터가 없는지도 확인해요. 키 관리는 11/26편을 참고하세요.\n□ 5. 관리: 취약한 패키지 알림을 켜두고, 백업 설정과 복원 방법은 사용하는 DB 서비스의 내 플랜에서 확인해요. 정기적으로 내보내기 해두면 좋아요.\n\nAI에게 이렇게 물어봐도 좋아요 (일반 예시):\n\"배포 전 보안 점검을 해줘. 테이블별 접근 규칙, 관리자 API 권한, 서버 입력 검증, 디버그/에러 노출, 의존성 취약점 순서로 확인하고 고칠 목록을 보여줘.\"\n※ 일반적인 점검 순서이며 보안을 보장하거나 모든 위험을 막아주지는 않아요. 사용하는 서비스의 공식 문서도 함께 확인하세요.\n\n점검을 마쳤다면 다음은 결제 연동이에요. 바이브페이는 사업자등록 없는 개인도 '개인' 유형으로 신청할 수 있어요. 판매 상품·운영 방식·업종 확인 후 이용 가능 여부를 안내하며, 신청만으로 결제가 바로 켜지지는 않고 심사 → 계약 → 연동 테스트 후 이용할 수 있어요. 사업자등록·신고 의무는 판매 상황에 따라 별도로 확인해주세요.\n심사는 접수 후 D+1일(영업일 기준)이며, 보완이 필요하면 연장될 수 있어요.\n\n처음이라도 괜찮아요. 순서대로 준비하세요.\n저장해두고 배포 전에 하나씩 확인해보세요. 신청은 프로필 링크(vibe-pay.co.kr)에서 할 수 있어요.",
+  "hashtags": [
+    "#바이브페이",
+    "#바이브코딩",
+    "#배포전체크",
+    "#웹보안",
+    "#보안체크리스트",
+    "#AI코딩",
+    "#노코드",
+    "#1인개발",
+    "#사이드프로젝트",
+    "#PG연동",
+    "#온라인결제",
+    "#개인결제",
+    "#비사업자결제",
+    "#릴스",
+    "#reels"
+  ],
+  "sources": [
+    "https://vibepay-makers.copperlime.chatgpt.site/",
+    "https://supabase.com/docs/guides/database/postgres/row-level-security",
+    "https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/",
+    "https://www.invicti.com/blog/web-security/broken-access-control",
+    "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+    "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Input_validation",
+    "https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/",
+    "https://www.zaproxy.org/docs/alerts/200010-1/",
+    "https://docs.github.com/en/code-security/concepts/supply-chain-security/about-dependabot-alerts",
+    "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-security-updates",
+    "https://supabase.com/docs/guides/platform/backups"
+  ]
+}
