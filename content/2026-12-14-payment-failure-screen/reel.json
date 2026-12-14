@@ -1,0 +1,99 @@
+{
+  "title": "결제 실패 화면, 고객이 떠나지 않게 쓰는 법",
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "결제 실패 화면",
+      "title": "결제 실패 시\n*'오류'*만\n띄우나요?",
+      "sub": "고객이 다시 결제하게 쓰는 법",
+      "dur": 3
+    },
+    {
+      "type": "list",
+      "title": "실패는\n*한 종류*가 아니에요",
+      "items": [
+        "고객이 결제창을 닫음",
+        "카드사가 승인 거절",
+        "연결 오류·확인 필요"
+      ],
+      "dur": 5
+    },
+    {
+      "type": "point",
+      "num": "1",
+      "title": "실패 문구는\n*3줄 공식*으로",
+      "body": "무슨 일인지 + 지금 할 일 하나\n주소·장바구니 유지\n카드번호는 재입력",
+      "dur": 5
+    },
+    {
+      "type": "point",
+      "num": "2",
+      "title": "거절 사유는\n*카드사 확인*으로",
+      "body": "자세한 사유는 카드사에 확인하게\n원문 메시지 대신 내 문구로",
+      "dur": 5
+    },
+    {
+      "type": "point",
+      "num": "3",
+      "title": "화면 뒤\n*주문 상태*도 정리",
+      "body": "닫음·실패 나눠 기록, 확정은 서버로\n여기까지 내 서비스가 만들 부분",
+      "dur": 5
+    },
+    {
+      "type": "stat",
+      "kicker": "바이브페이",
+      "title": "심사는 빠르게,\n개인도 신청",
+      "stats": [
+        {
+          "big": "*D+1* 빠른 심사",
+          "label": "접수 후 D+1일 (영업일 기준)\n보완 시 연장될 수 있어요"
+        },
+        {
+          "big": "개인도\n온라인 결제 받기",
+          "label": "비사업자·개인도 PG 연동\n(심사·계약 후 이용)"
+        }
+      ],
+      "dur": 5
+    },
+    {
+      "type": "cta",
+      "title": "*저장*해두고\n출시 전에 테스트",
+      "body": "개인도 결제 받기\n프로필 링크(vibe-pay.co.kr)에서 신청",
+      "handle": "@vibepay2026",
+      "dur": 4
+    }
+  ],
+  "cover_scene": 0,
+  "caption": "개인·비사업자도 PG 연동으로 고객에게 온라인 결제를 받을 수 있어요(심사·계약 후 이용). 심사는 접수 후 D+1일(영업일 기준)로 빠르게 진행돼요.\n\n결제는 붙였는데, 실패하면 화면에 \"오류가 발생했습니다\"만 뜨나요? 고객은 무엇을 해야 할지 몰라 그냥 창을 닫을 수 있어요.\n\n[저장용] 결제 실패 화면 체크리스트\n□ 1. 실패 종류 나누기: 고객이 결제창을 닫은 경우 / 카드사가 승인을 거절한 경우(인증 실패 포함) / 연결 오류로 결과 확인이 필요한 경우는 안내와 다음 행동이 달라요.\n□ 2. 문구 3줄 공식: 무슨 일인지(고객 탓으로 들리지 않게) + 지금 할 일 하나 + 주소·연락처 같은 입력값과 장바구니는 화면에 그대로. 카드번호는 결제창에서 다시 입력하게 해요(카드 정보를 내 서버에 저장하라는 뜻이 아니에요).\n　예시 문구(일반 예시): \"결제가 완료되지 않았어요. 입력하신 주문 정보는 그대로 있어요. [다시 결제하기] [다른 카드로]\"\n□ 3. 버튼은 상황에 맞게: 결제창을 닫은 경우엔 [다시 결제하기], 카드사 거절엔 [다른 카드로]와 \"카드사 확인\" 안내. 연결 오류처럼 결제 여부가 불확실할 땐 바로 재결제를 권하지 말고 \"결제 결과를 확인하고 있어요\"로 안내한 뒤 서버에서 확인해요.\n□ 4. 거절 사유는 카드사 확인으로: 자세한 거절 사유는 카드사가 카드 소유자에게 안내하는 경우가 많아요. 결제사에서 온 원문 메시지를 그대로 띄우기보다 내 서비스 문구로 바꿔 보여주세요. 구체적인 코드와 문구는 연동문서에서 확인해요.\n□ 5. 화면 뒤 주문 상태 정리: 결제 전에 만들어 둔 대기 주문을 결제창 닫음·실패로 나눠 기록하고, 결제 확정은 화면이 아니라 서버가 받은 최종 결과로 판단해요. 결제창을 닫으면 주문 정보가 함께 넘어오지 않을 수 있으니, 대기 주문을 어떻게 정리할지 미리 정해두세요.\n□ 6. 출시 전 테스트: 결제창 닫기 / 카드 거절 / 연결 끊김 상황에서 화면이 \"확인 중\"에 멈추지 않는지, 입력값이 유지되는지 확인해요.\n※ 실패 화면 문구, 재시도 동선, 주문 상태 정리는 내 서비스가 만들 부분이에요.\n(서버가 최종 결과를 받는 방법은 11/30편, 이미 결제된 건의 취소·환불은 12/07편, 정기결제 실패 처리는 12/12편 참고)\n\nAI에게 이렇게 물어봐도 좋아요:\n\"승인·취소·결과 확인과 중복 결제 방지를 설계해줘. 실제 연동 전에 테스트할 항목도 알려줘.\" (바이브페이 랜딩 예시)\n여기에 이렇게 덧붙여 보세요(일반 예시): \"결제창 닫음, 카드사 거절, 연결 오류마다 다른 안내 문구와 버튼을 만들고, 실패해도 주문 입력값과 장바구니는 화면에 유지해줘. 카드번호는 다시 입력받아. 대기 주문은 닫음·실패로 나눠 기록해줘.\"\n\n바이브페이 일반결제는 신용·체크카드 건별 결제예요. 개인 신청 시 이용 가능 여부는 판매 상품·업종·운영 방식 심사에 따라 안내되며, 신청만으로 결제가 바로 켜지지는 않고 심사 → 계약 → 연동 테스트 후 이용할 수 있어요. 심사가 끝나면 연동문서를 이메일로 보내드리고, 제작 환경에 맞는 AI 명령문도 함께 쓸 수 있어요(제작 도구가 외부 API 연결·서버 기능을 지원해야 해요).\n심사는 접수 후 D+1일(영업일 기준)이며, 보완이 필요하면 연장될 수 있어요. 사업자등록·신고 의무는 판매 상황에 따라 별도로 확인해주세요.\n\n처음이라도 괜찮아요. 순서대로 준비하세요.\n저장해두고 출시 전에 하나씩 테스트해보세요. 신청은 프로필 링크(vibe-pay.co.kr)에서 할 수 있어요.",
+  "hashtags": [
+    "#바이브페이",
+    "#바이브코딩",
+    "#결제연동",
+    "#결제실패",
+    "#결제UX",
+    "#PG연동",
+    "#온라인결제",
+    "#개인결제",
+    "#비사업자결제",
+    "#노코드",
+    "#1인개발",
+    "#사이드프로젝트",
+    "#릴스",
+    "#reels"
+  ],
+  "sources": [
+    "https://vibepay-makers.copperlime.chatgpt.site/",
+    "https://docs.tosspayments.com/sdk/error-codes",
+    "https://docs.tosspayments.com/guides/v2/payment-widget/integration",
+    "https://techchat.tosspayments.com/m/1365153494259990538",
+    "https://docs.stripe.com/declines/card",
+    "https://baymard.com/learn/payment-ux",
+    "https://baymard.com/learn/checkout-flow-ux-optimization",
+    "https://baymard.com/research-articles/preserve-card-details-on-error",
+    "https://worldpay.com/insights/articles/handling-retries-timeouts-and-edge-cases-without-breaking-checkout",
+    "https://www.cashfree.com/blog/ecommerce-payment-failures/",
+    "https://learn.aghanim.com/articles/2125083160-handle-pending-payments-and-asynchronous-payment-methods",
+    "https://support.peachpayments.com/support/solutions/articles/47001098669-troubleshooting-why-is-a-payment-stuck-in-a-pending-status-",
+    "https://www.indiehackers.com/post/i-tested-payment-flows-on-120-websites-these-7-mistakes-kept-appearing-0954f2bc15"
+  ]
+}
